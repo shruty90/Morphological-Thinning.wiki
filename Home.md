@@ -18,7 +18,7 @@ Also, the while condition can be changed if the user does not want a 1 pixel thi
 This module can be added to a project that can read and write a PBM file or PGM file that is thresholded.  
 Don't forget to include the header file/s while using it in a VS project.
 
-#####Disclaimer:I have only ported the code with slight modifications from [MATLAB](http://www.mathworks.com/matlabcentral/fileexchange/27291-thinning-image) to C, and have not included any image processing libraries.
+Please Note:I have only ported the code with slight modifications from [MATLAB](http://www.mathworks.com/matlabcentral/fileexchange/27291-thinning-image) to C, and have not included any image processing libraries.
 
 
 
